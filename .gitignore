@@ -1,0 +1,11 @@
+# Секреты и состояние админки (не выгружать в Git)
+private/admin.php
+private/attempts.php
+*.tmp*
+*.bak
+*.log
+
+# Резервные архивы и системные файлы
+*.zip
+.DS_Store
+Thumbs.db

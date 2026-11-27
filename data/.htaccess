@@ -1,0 +1,5 @@
+# Каталог читается сайтом, но браузер не должен его кэшировать надолго
+<IfModule mod_headers.c>
+    Header set Cache-Control "no-cache"
+</IfModule>
+Options -Indexes

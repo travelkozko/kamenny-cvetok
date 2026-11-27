@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каменный цветок — Памятники из натурального камня и ритуальные услуги</title>
+    <meta name="description" content="Ритуальный салон «Каменный цветок». Изготовление и установка памятников из гранита и мрамора, оград, благоустройство и полный спектр ритуальных услуг.">
+    <link rel="icon" type="image/svg+xml" href="assets/img/stone-lotus-badge.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header" id="siteHeader">
+        <div class="header-content">
+            <button type="button" class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Открыть меню">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+
+            <button type="button" class="logo" aria-label="На главную">
+                <img src="assets/img/stone-lotus.svg" alt="" class="logo-mark" width="48" height="39">
+                <span class="logo-wordmark">
+                    <span class="logo-text" data-company>Каменный цветок</span>
+                    <span class="logo-sub">Ритуальный салон</span>
+                </span>
+            </button>
+
+            <nav class="nav-menu" aria-label="Основная навигация">
+                <button type="button" class="nav-link" onclick="showPage('home')">Главная</button>
+                <button type="button" class="nav-link" onclick="showPage('catalog')">Каталог</button>
+                <button type="button" class="nav-link" onclick="showPage('portfolio')">Наши работы</button>
+                <button type="button" class="nav-link" onclick="showPage('services')">Услуги</button>
+                <button type="button" class="nav-link" onclick="showPage('about')">О компании</button>
+                <button type="button" class="nav-link" onclick="showPage('contacts')">Контакты</button>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+73433221100" class="phone-number" id="headerPhone">+7 (343) 322-11-00</a>
+            </div>
+        </div>
+    </header>
+
+    <a href="tel:+73433221100" class="floating-call-btn" id="floatingCallBtn" aria-label="Позвонить в салон">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+
+    <div class="mobile-nav-overlay" onclick="closeMobileMenu()"></div>
+    <nav class="mobile-nav" aria-label="Мобильное меню">
+        <div class="mobile-nav-header">
+            <button type="button" class="logo">
+                <img src="assets/img/stone-lotus.svg" alt="" class="logo-mark" width="40" height="32">
+                <span class="logo-wordmark">
+                    <span class="logo-text" data-company>Каменный цветок</span>
+                    <span class="logo-sub">Ритуальный салон</span>
+                </span>
+            </button>
+            <button type="button" class="mobile-nav-close" onclick="closeMobileMenu()" aria-label="Закрыть меню">✕</button>
+        </div>
+        <div class="mobile-nav-menu">
+            <a class="mobile-nav-link" onclick="showPage('home')">Главная</a>
+            <a class="mobile-nav-link" onclick="showPage('catalog')">Каталог</a>
+            <a class="mobile-nav-link" onclick="showPage('portfolio')">Наши работы</a>
+            <a class="mobile-nav-link" onclick="showPage('services')">Услуги</a>
+            <a class="mobile-nav-link" onclick="showPage('about')">О компании</a>
+            <a class="mobile-nav-link" onclick="showPage('contacts')">Контакты</a>
+        </div>
+    </nav>
+
+    <main class="site-main">
+        <!-- ==================== ГЛАВНАЯ ==================== -->
+        <section class="page-section" id="homePage">
+            <div class="hero-section">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <h1 class="hero-title display-font hero-stagger hero-stagger-1">Памятники из натурального камня</h1>
+                        <p class="hero-subtitle hero-stagger hero-stagger-2">Изготовление и установка памятников из гранита и мрамора, оград и мемориальных комплексов. Бережно ведём заказ от первого эскиза до монтажа.</p>
+
+                        <div class="hero-cta hero-stagger hero-stagger-3">
+                            <button type="button" class="btn btn-primary" onclick="showPage('catalog')">Смотреть каталог</button>
+                            <button type="button" class="btn btn-secondary" onclick="document.getElementById('calculator').scrollIntoView({behavior: 'smooth'})">Рассчитать стоимость</button>
+                        </div>
+
+                        <div class="social-buttons hero-stagger hero-stagger-3">
+                            <a href="tel:+73433221100" class="btn btn-quiet" id="heroCallBtn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                Позвонить
+                            </a>
+                            <a href="https://t.me/" class="btn btn-telegram" target="_blank" rel="noopener" id="heroTelegramBtn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5 2 12.5l7 1.5M21 5l-2.5 15L9 14M21 5 9 14v5l3.2-3.2"/></svg>
+                                Telegram
+                            </a>
+                            <a href="https://wa.me/" class="btn btn-whatsapp" target="_blank" rel="noopener" id="heroWhatsappBtn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                WhatsApp
+                            </a>
+                        </div>
+
+                        <div class="hero-meta hero-stagger hero-stagger-3">
+                            <div class="hero-meta-item">
+                                <span class="hero-meta-value">Гранит и мрамор</span>
+                                <span class="hero-meta-label">Карельский габбро-диабаз и уральский камень</span>
+                            </div>
+                            <div class="hero-meta-item">
+                                <span class="hero-meta-value">10 лет гарантии</span>
+                                <span class="hero-meta-label">На материал, гравировку и установку</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-monolith hero-stagger hero-stagger-4" id="heroMonolith" aria-hidden="true">
+                        <div class="hero-monolith-glow"></div>
+                        <svg class="hero-lotus-svg" viewBox="95 205 1064 855" xmlns="http://www.w3.org/2000/svg">
+                            <g transform="translate(0)">
+                                <defs><clipPath id="hl-p2"><path d="M328 335 Q286 478 324 551 Q414 587 485 669 Q445 541 477 432 Q416 365 328 335Z"/></clipPath></defs>
+                                <g clip-path="url(#hl-p2)"><path fill="#efdbba" d="M328 335 Q286 478 324 551 Q414 587 485 669 Q445 541 477 432 Q416 365 328 335Z"/><polygon data-facet="left" points="328,335 371,465 477,432" fill="#fff0d8"/><polygon data-facet="left" points="328,335 317,539 371,465" fill="#f6e2c3"/><polygon data-facet="shade" points="317,539 371,465 485,669" fill="#dcc099"/></g>
+                                <defs><clipPath id="hl-p7"><path d="M161 540 Q404 501 614 904 C500 862 381 863 294 773 Q189 682 161 540Z"/></clipPath></defs>
+                                <g clip-path="url(#hl-p7)"><path fill="#efdbba" d="M161 540 Q404 501 614 904 C500 862 381 863 294 773 Q189 682 161 540Z"/><polygon data-facet="left" points="161,540 279,643 442,654" fill="#fff0da"/><polygon data-facet="shade" points="161,540 279,643 359,781 295,826" fill="#e5c79f"/><polygon data-facet="left" points="279,643 415,650 401,761 359,781" fill="#f6e4c7"/><polygon data-facet="shade" points="401,761 614,904 437,856" fill="#ddbd93"/><polygon data-facet="mid" points="415,650 614,904 401,761" fill="#f5dfbb"/></g>
+                                <defs><clipPath id="hl-p14"><path d="M107 734 Q164 713 216 716 Q318 869 514 899 Q252 963 107 734Z"/></clipPath></defs>
+                                <g clip-path="url(#hl-p14)"><path fill="#efdbba" d="M107 734 Q164 713 216 716 Q318 869 514 899 Q252 963 107 734Z"/><polygon data-facet="left" points="107,734 216,716 314,822 265,806" fill="#f9e5c8"/><polygon data-facet="shade" points="107,734 265,806 296,920" fill="#e3c69f"/></g>
+                            </g>
+                            <g transform="translate(1254) scale(-1 1)">
+                                <defs><clipPath id="hl-p20"><path d="M328 335 Q286 478 324 551 Q414 587 485 669 Q445 541 477 432 Q416 365 328 335Z"/></clipPath></defs>
+                                <g clip-path="url(#hl-p20)"><path fill="#efdbba" d="M328 335 Q286 478 324 551 Q414 587 485 669 Q445 541 477 432 Q416 365 328 335Z"/><polygon data-facet="right" points="328,335 371,465 477,432" fill="#fff0d8"/><polygon data-facet="right" points="328,335 317,539 371,465" fill="#f6e2c3"/><polygon data-facet="shade" points="317,539 371,465 485,669" fill="#dcc099"/></g>
+                                <defs><clipPath id="hl-p25"><path d="M161 540 Q404 501 614 904 C500 862 381 863 294 773 Q189 682 161 540Z"/></clipPath></defs>
+                                <g clip-path="url(#hl-p25)"><path fill="#efdbba" d="M161 540 Q404 501 614 904 C500 862 381 863 294 773 Q189 682 161 540Z"/><polygon data-facet="right" points="161,540 279,643 442,654" fill="#fff0da"/><polygon data-facet="shade" points="161,540 279,643 359,781 295,826" fill="#e5c79f"/><polygon data-facet="right" points="279,643 415,650 401,761 359,781" fill="#f6e4c7"/><polygon data-facet="shade" points="401,761 614,904 437,856" fill="#ddbd93"/><polygon data-facet="mid" points="415,650 614,904 401,761" fill="#f5dfbb"/></g>
+                                <defs><clipPath id="hl-p32"><path d="M107 734 Q164 713 216 716 Q318 869 514 899 Q252 963 107 734Z"/></clipPath></defs>
+                                <g clip-path="url(#hl-p32)"><path fill="#efdbba" d="M107 734 Q164 713 216 716 Q318 869 514 899 Q252 963 107 734Z"/><polygon data-facet="right" points="107,734 216,716 314,822 265,806" fill="#f9e5c8"/><polygon data-facet="shade" points="107,734 265,806 296,920" fill="#e3c69f"/></g>
+                            </g>
+                            <defs><clipPath id="hl-center"><path d="M627 220 C481 370 434 590 548 761 Q602 851 627 904 Q661 832 706 757 C813 578 783 381 627 220Z"/></clipPath></defs>
+                            <g clip-path="url(#hl-center)"><path fill="#efdbba" d="M627 220 C481 370 434 590 548 761 Q602 851 627 904 Q661 832 706 757 C813 578 783 381 627 220Z"/><polygon data-facet="left" points="627,220 520,362 541,450 627,321" fill="#fff2dc"/><polygon data-facet="right" points="627,220 627,321 714,450 736,355" fill="#ecd4af"/><polygon data-facet="left" points="627,321 541,450 627,682" fill="#f8e3c1"/><polygon data-facet="right" points="627,321 714,450 627,682" fill="#fff0d4"/><polygon data-facet="shade" points="541,450 484,544 515,578 627,682" fill="#e9cfaa"/><polygon data-facet="right" points="714,450 770,544 740,578 627,682" fill="#ead1ab"/><polygon data-facet="shade" points="515,578 556,762 627,682" fill="#e1c298"/><polygon data-facet="mid" points="740,578 698,762 627,682" fill="#e4c69e"/><polygon data-facet="shade" points="556,762 627,682 627,904" fill="#d8b68c"/><polygon data-facet="right" points="627,682 698,762 627,904" fill="#ebcda5"/></g>
+                            <defs><clipPath id="hl-cup"><path d="M365 930 C451 949 536 917 627 919 C723 917 805 949 889 930 Q780 1046 627 1045 Q471 1046 365 930Z"/></clipPath></defs>
+                            <g clip-path="url(#hl-cup)"><path fill="#efdbba" d="M365 930 C451 949 536 917 627 919 C723 917 805 949 889 930 Q780 1046 627 1045 Q471 1046 365 930Z"/><polygon data-facet="left" points="365,930 523,965 600,1045 455,1028" fill="#d4b38a"/><polygon data-facet="mid" points="509,922 745,922 733,965 523,965" fill="#fff0d7"/><polygon data-facet="mid" points="523,965 733,965 654,1045 600,1045" fill="#eccda4"/><polygon data-facet="right" points="733,965 889,930 800,1034 654,1045" fill="#dfbe96"/></g>
+                        </svg>
+                        <div class="hero-monolith-caption">
+                            <div class="hero-monolith-name" data-company>Каменный цветок</div>
+                            <div class="hero-monolith-role">Ритуальный салон</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <div class="container">
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14M7 21V9l5-5 5 5v12M10 13h4"/></svg>
+                            </div>
+                            <h3 class="feature-title">Собственное производство</h3>
+                            <p class="feature-description">Полный цикл резки, полировки и художественной гравировки без посредников.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 21 9 17 21 7 21 3 9 12 2"/><path d="M12 2v19M3 9h18"/></svg>
+                            </div>
+                            <h3 class="feature-title">Отборный натуральный камень</h3>
+                            <p class="feature-description">Карельский габбро-диабаз, мансуровский гранит и мрамор проверенных месторождений.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/></svg>
+                            </div>
+                            <h3 class="feature-title">Индивидуальные эскизы</h3>
+                            <p class="feature-description">Согласуем макет памятника, портрет и расположение надписей до начала резьбы.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                            </div>
+                            <h3 class="feature-title">Официальная гарантия 10 лет</h3>
+                            <p class="feature-description">Фиксируем сроки, стоимость и гарантию на камень и установку в договоре.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="process-section">
+                <div class="container">
+                    <div class="section-heading">
+                        <h2 class="section-title display-font">Как мы работаем</h2>
+                        <p class="section-subtitle">Спокойный и понятный порядок работы: на каждом этапе вы видите макет и точную стоимость.</p>
+                    </div>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="process-number">01</div>
+                            <h3 class="process-title">Консультация</h3>
+                            <p class="process-description">Выбираем форму, породу камня и комплектацию под ваш бюджет и участок.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-number">02</div>
+                            <h3 class="process-title">Эскиз и расчёт</h3>
+                            <p class="process-description">Готовим макет с ретушью портрета и эпитафией, фиксируем итоговую цену.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-number">03</div>
+                            <h3 class="process-title">Изготовление</h3>
+                            <p class="process-description">Вырезаем стелу, полируем грани и выполняем гравировку в собственной мастерской.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-number">04</div>
+                            <h3 class="process-title">Доставка и монтаж</h3>
+                            <p class="process-description">Доставляем и устанавливаем памятник, ограду и благоустройство с гарантией.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="calculator-wrap" id="calculator">
+                <div class="container">
+                    <div class="section-heading">
+                        <h2 class="section-title display-font">Калькулятор стоимости</h2>
+                        <p class="section-subtitle">Выберите базовые параметры, чтобы увидеть ориентир цены и отправить расчёт мастеру.</p>
+                    </div>
+
+                    <div class="calculator-shell">
+                        <div class="calculator-panel">
+                            <div class="calc-form-group">
+                                <span class="calc-label">Тип памятника</span>
+                                <div class="calc-options">
+                                    <button type="button" class="calc-option selected" data-type="single" onclick="selectCalcOption(this, 'type')">Одиночный</button>
+                                    <button type="button" class="calc-option" data-type="double" onclick="selectCalcOption(this, 'type')">Двойной</button>
+                                    <button type="button" class="calc-option" data-type="complex" onclick="selectCalcOption(this, 'type')">Мемориальный комплекс</button>
+                                </div>
+                            </div>
+
+                            <div class="calc-form-group">
+                                <span class="calc-label">Материал</span>
+                                <div class="calc-options">
+                                    <button type="button" class="calc-option selected" data-material="granite" onclick="selectCalcOption(this, 'material')">Гранит</button>
+                                    <button type="button" class="calc-option" data-material="marble" onclick="selectCalcOption(this, 'material')">Мрамор</button>
+                                </div>
+                            </div>
+
+                            <div class="calc-form-group">
+                                <span class="calc-label">Дополнительные работы</span>
+                                <div class="calc-options">
+                                    <button type="button" class="calc-option" data-service="portrait" onclick="toggleCalcOption(this)">Портрет</button>
+                                    <button type="button" class="calc-option" data-service="engraving" onclick="toggleCalcOption(this)">Гравировка</button>
+                                    <button type="button" class="calc-option" data-service="flower" onclick="toggleCalcOption(this)">Цветник</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <aside class="calc-summary">
+                            <div class="calc-result-label">Ориентировочная стоимость</div>
+                            <div class="calc-result-price" id="calcPrice">от 25 000 ₽</div>
+                            <ul class="calc-breakdown" id="calcBreakdown">
+                                <li><span>Тип</span><strong>Одиночный</strong></li>
+                                <li><span>Материал</span><strong>Гранит</strong></li>
+                                <li><span>Дополнительно</span><strong>Базовая комплектация</strong></li>
+                            </ul>
+                            <a class="btn btn-primary" id="calcAskBtn" href="#" target="_blank" rel="noopener" style="width: 100%;">Получить точный расчёт</a>
+                            <p class="calc-note">Итоговая стоимость зависит от размера стелы, толщины камня и особенностей установки.</p>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== КАТАЛОГ ==================== -->
+        <section class="page-section" id="catalogPage">
+            <div class="container">
+                <div class="catalog-header">
+                    <div>
+                        <h1 class="page-title display-font">Каталог памятников</h1>
+                        <p class="page-lead">Выберите модель из наличия или под заказ — любую форму можно выполнить в нужном размере и камне.</p>
+                    </div>
+                    <div class="search-box">
+                        <input type="search" class="search-input" placeholder="Поиск по названию или артикулу" id="searchInput" oninput="searchProducts()" aria-label="Поиск по каталогу">
+                        <span class="search-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="quick-filters" id="quickFilters">
+                    <button type="button" class="filter-btn" onclick="toggleQuickFilter('granite', this)">Гранит</button>
+                    <button type="button" class="filter-btn" onclick="toggleQuickFilter('marble', this)">Мрамор</button>
+                    <button type="button" class="filter-btn" onclick="toggleQuickFilter('price_low', this)">До 30 000 ₽</button>
+                    <button type="button" class="filter-btn" onclick="toggleQuickFilter('price_mid', this)">30–50 000 ₽</button>
+                    <button type="button" class="filter-btn" onclick="toggleQuickFilter('price_high', this)">От 50 000 ₽</button>
+                </div>
+
+                <div class="catalog-layout">
+                    <aside class="sidebar">
+                        <h2 class="sidebar-title">Категории</h2>
+                        <ul class="category-list" id="sidebarCategories"></ul>
+                    </aside>
+                    <div class="main-content">
+                        <div class="products-grid" id="productsGrid"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== НАШИ РАБОТЫ ==================== -->
+        <section class="page-section" id="portfolioPage">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title display-font">Наши работы</h1>
+                    <p class="page-lead">Примеры выполненных памятников, оград и комплексного благоустройства участков.</p>
+                </div>
+                <div class="portfolio-filters">
+                    <button type="button" class="filter-btn active" onclick="filterPortfolio('all')">Все работы</button>
+                    <button type="button" class="filter-btn" onclick="filterPortfolio('single')">Одиночные</button>
+                    <button type="button" class="filter-btn" onclick="filterPortfolio('double')">Двойные</button>
+                    <button type="button" class="filter-btn" onclick="filterPortfolio('complex')">Комплексы</button>
+                </div>
+                <div class="portfolio-grid" id="portfolioGrid"></div>
+            </div>
+        </section>
+
+        <!-- ==================== УСЛУГИ ==================== -->
+        <section class="page-section" id="servicesPage">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title display-font">Услуги салона</h1>
+                    <p class="page-lead">Полный спектр ритуальных услуг и собственная гранитная мастерская — от оформления документов до установки мемориала.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h3>Изготовление памятников</h3>
+                        <p>Одиночные, двойные и фигурные памятники из гранита и мрамора по каталогу и индивидуальным эскизам.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Художественная гравировка</h3>
+                        <p>Ретушь и перенос портретов, эпитафии, шрифты, орнаменты, покрытие сусальным золотом и антидождём.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Установка и благоустройство</h3>
+                        <p>Монтаж стел, заливка фундамента, укладка тротуарной и гранитной плитки, установка оград, столов и лавок.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Полный спектр ритуальных услуг</h3>
+                        <p>Организация похорон, оформление документов для захоронения и широкий выбор ритуальных принадлежностей.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Кресты, надгробия и атрибуты</h3>
+                        <p>Гранитные вазы, лампады, надгробные плиты, кованые и металлические ограды в едином стиле.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Реставрация и обновление</h3>
+                        <p>Выравнивание покосившихся памятников, чистка камня, обновление надписей и восстановление элементов.</p>
+                    </article>
+                </div>
+
+                <div class="faq-wrap">
+                    <h2 class="faq-heading display-font">Частые вопросы</h2>
+                    <div class="faq-section">
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" aria-expanded="false" onclick="toggleFAQ(this)">
+                                Сколько времени занимает изготовление памятника?
+                            </button>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    <p>Изготовление стандартного памятника занимает в среднем 2–3 недели. Индивидуальные резные формы и комплексы — от 4 до 6 недель. Точный срок закрепляем в договоре.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" aria-expanded="false" onclick="toggleFAQ(this)">
+                                Какая гарантия предоставляется на изделия и монтаж?
+                            </button>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    <p>Предоставляем официальную гарантию 10 лет на камень, гравировку и установочные работы. Натуральный гранит при правильном монтаже сохраняет вид десятилетиями.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" aria-expanded="false" onclick="toggleFAQ(this)">
+                                Можно ли заказать памятник по индивидуальному эскизу?
+                            </button>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    <p>Да, мы работаем по вашим фотографиям, наброскам и пожеланиям. Перед изготовлением подготовим и согласуем с вами макет с размерами и портретом.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" aria-expanded="false" onclick="toggleFAQ(this)">
+                                Как ухаживать за гранитным памятником?
+                            </button>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    <p>Гранит неприхотлив: достаточно периодически протирать его мягкой влажной тканью. Не используйте абразивные порошки и жёсткие металлические щётки, чтобы сохранить зеркальную полировку.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== О КОМПАНИИ ==================== -->
+        <section class="page-section" id="aboutPage">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title display-font">О салоне</h1>
+                    <p class="page-lead">Ритуальный салон «Каменный цветок» — мастерская натурального камня и бережная помощь семьям на всех этапах.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-copy">
+                        <p>Мы создаём памятники и мемориальные комплексы из природного гранита и мрамора, уделяя внимание каждой грани, пропорции и детали портрета. Наша задача — снять с семьи лишние заботы и выполнить работу достойно и в срок.</p>
+                        <p>В салоне можно посмотреть образцы камня, выбрать готовую модель или составить индивидуальный проект, а также оформить всё необходимое для благоустройства участка.</p>
+                    </div>
+                    <ul class="about-list">
+                        <li>Собственная камнеобрабатывающая мастерская</li>
+                        <li>Проверенный гранит и мрамор с сертификатами</li>
+                        <li>Бережная ретушь фотографий и точная гравировка</li>
+                        <li>Фиксированная смета без скрытых доплат</li>
+                        <li>Официальная гарантия 10 лет на работы и монтаж</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== КОНТАКТЫ ==================== -->
+        <section class="page-section" id="contactsPage">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title display-font">Контакты</h1>
+                    <p class="page-lead">Свяжитесь с нами по телефону или в мессенджере — ответим на вопросы и поможем с расчётом.</p>
+                </div>
+
+                <div class="contacts-card">
+                    <div class="contact-row" id="contactsAddressRow">
+                        <span class="contact-label">Адрес салона</span>
+                        <span class="contact-value" id="contactsAddress"></span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-label">Телефон</span>
+                        <span class="contact-value tabular"><a href="tel:+73433221100" id="contactsPhoneLink">+7 (343) 322-11-00</a></span>
+                    </div>
+                    <div class="contact-row" id="contactsEmailRow">
+                        <span class="contact-label">Электронная почта</span>
+                        <span class="contact-value"><a id="contactsEmail" href="#"></a></span>
+                    </div>
+                    <div class="contact-row" id="contactsHoursRow">
+                        <span class="contact-label">Режим работы</span>
+                        <span class="contact-value" id="contactsHours"></span>
+                    </div>
+
+                    <div class="social-buttons" style="margin-top: 28px;">
+                        <a href="#" class="btn btn-telegram" target="_blank" rel="noopener" id="contactsTelegramBtn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5 2 12.5l7 1.5M21 5l-2.5 15L9 14M21 5 9 14v5l3.2-3.2"/></svg>
+                            Написать в Telegram
+                        </a>
+                        <a href="#" class="btn btn-whatsapp" target="_blank" rel="noopener" id="contactsWhatsappBtn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            Написать в WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <button type="button" class="logo" aria-label="На главную">
+                <img src="assets/img/stone-lotus.svg" alt="" class="logo-mark" width="38" height="31">
+                <span class="logo-wordmark">
+                    <span class="logo-text" style="font-size: 20px;" data-company>Каменный цветок</span>
+                    <span class="logo-sub" style="font-size: 12px;">Ритуальный салон</span>
+                </span>
+            </button>
+            <div class="footer-meta" id="footerHours">Пн–Пт: 09:00–19:00 · Сб: 09:00–16:00 · Вс: выходной</div>
+        </div>
+    </footer>
+
+    <!-- ==================== МОДАЛКА ТОВАРА ==================== -->
+    <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button type="button" class="modal-close" onclick="closeModal('productModal')" aria-label="Закрыть">✕</button>
+            <div class="modal-gallery"><img src="" alt="" class="gallery-image" id="modalImage"></div>
+            <div class="modal-info">
+                <h2 class="modal-title display-font" id="modalTitle"></h2>
+                <p class="modal-subtitle" id="modalSubtitle"></p>
+                <div class="modal-specs" id="modalSpecs"></div>
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="modal-actions">
+                    <a class="btn btn-primary" id="modalAskBtn" href="#" target="_blank" rel="noopener">Узнать подробнее</a>
+                    <a href="tel:+73433221100" class="btn btn-secondary" id="modalCallBtn">Позвонить</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="notification" id="notification" role="status" aria-live="polite"></div>
+
+    <script src="js/site.js"></script>
+</body>
+</html>
